@@ -1,0 +1,57 @@
+.footer {
+  margin-top: auto;
+  background: radial-gradient(circle at 10% 20%, #f8ecff, #fff 55%);
+  border-top: 1px solid var(--color-border);
+}
+
+.inner {
+  width: min(1180px, 100% - 2rem);
+  margin: 0 auto;
+  padding: 2rem 0;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.brand h2 {
+  font-size: 1.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.brand p {
+  color: var(--color-muted);
+  max-width: 36rem;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.menu a {
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  background: white;
+  border: 1px solid var(--color-border);
+}
+
+.contacts {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.contacts a {
+  width: fit-content;
+  font-weight: 600;
+}
+
+.contacts p {
+  color: var(--color-muted);
+}
+
+@media (min-width: 900px) {
+  .inner {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    align-items: start;
+  }
+}

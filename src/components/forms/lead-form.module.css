@@ -1,0 +1,53 @@
+.form {
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: white;
+  padding: 1rem;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.form h3 {
+  font-size: 1.1rem;
+}
+
+.fields {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.fields label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.fields input,
+.fields textarea,
+.fields select {
+  border: 1px solid var(--color-border);
+  border-radius: 0.65rem;
+  padding: 0.62rem 0.72rem;
+  font: inherit;
+}
+
+.form button {
+  width: fit-content;
+  border: 0;
+  border-radius: 0.72rem;
+  background: var(--color-accent);
+  color: white;
+  padding: 0.7rem 1rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+.form button:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+.message {
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}

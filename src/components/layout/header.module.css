@@ -1,0 +1,150 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  width: min(1180px, 100% - 2rem);
+  margin: 0 auto;
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+}
+
+.topRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.logo span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo small {
+  color: var(--color-muted);
+  font-weight: 500;
+  font-size: 0.72rem;
+}
+
+.logoBadge {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.65rem;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: linear-gradient(135deg, var(--color-accent), #ff9447);
+}
+
+.burger {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.5rem 0.85rem;
+  font: inherit;
+}
+
+.search {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+}
+
+.search input {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+  background: white;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+}
+
+.search button {
+  border: none;
+  border-radius: 0.8rem;
+  padding: 0.7rem 1rem;
+  font: inherit;
+  color: white;
+  background: var(--color-accent);
+}
+
+.actions {
+  display: none;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 0.9rem;
+}
+
+.actions a {
+  color: var(--color-text);
+}
+
+.menu {
+  display: none;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  padding: 0.2rem 0;
+}
+
+.menu a {
+  padding: 0.55rem 0.65rem;
+  border-radius: 0.7rem;
+  background: var(--color-soft);
+  font-size: 0.9rem;
+}
+
+.menuOpen {
+  display: grid;
+}
+
+@media (min-width: 960px) {
+  .topRow {
+    grid-template-columns: auto 1fr auto;
+    gap: 1rem;
+  }
+
+  .burger {
+    display: none;
+  }
+
+  .search {
+    grid-column: auto;
+  }
+
+  .actions {
+    display: inline-flex;
+  }
+
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .menu a {
+    background: transparent;
+    border: 1px solid transparent;
+  }
+
+  .menu a:hover {
+    border-color: var(--color-border);
+    background: white;
+  }
+}
